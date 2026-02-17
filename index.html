@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BellaPiel | Blog de Cosmética y Skincare</title>
+    <style>
+        /* Variables de Diseño */
+        :root {
+            --primary: #F4EBE6;
+            --accent: #9A8C98;
+            --text-dark: #2D2D2D;
+            --text-light: #666;
+            --btn-color: #4A4E69;
+            --white: #FFFFFF;
+        }
+
+        /* Estilos Generales */
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #FAFAFA;
+        }
+
+        h1, h2, h3 { color: var(--text-dark); margin-bottom: 1rem; }
+        a { text-decoration: none; color: inherit; }
+
+        /* Header */
+        header {
+            background: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 1px; color: var(--btn-color); }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav a { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--primary);
+            padding: 4rem 5%;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 50vh;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+        .hero p { font-size: 1.2rem; color: var(--text-light); max-width: 600px; margin-bottom: 2rem; }
+        
+        .btn {
+            background-color: var(--btn-color);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        .btn:hover { transform: translateY(-2px); opacity: 0.9; }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            padding: 4rem 10%;
+            background: var(--white);
+        }
+
+        .feature-card { text-align: center; padding: 2rem; border: 1px solid #eee; border-radius: 8px; }
+        .feature-icon { font-size: 2rem; margin-bottom: 1rem; color: var(--accent); }
+
+        /* Newsletter (Lead Magnet) */
+        .newsletter {
+            background-color: var(--btn-color);
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 5%;
+        }
+        
+        .newsletter h2 { color: var(--white); }
+        .newsletter input {
+            padding: 12px;
+            border-radius: 4px;
+            border: none;
+            width: 300px;
+            margin-right: 10px;
+        }
+        .newsletter .btn-sub {
+            background-color: var(--primary);
+            color: var(--text-dark);
+            border: none;
+            padding: 12px 24px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #222;
+            color: #888;
+            font-size: 0.8rem;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; } /* Simplificado para el ejemplo */
+            .newsletter input { width: 100%; margin-bottom: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">BellaPiel.</div>
+        <nav>
+            <ul>
+                <li><a href="#">Skincare</a></li>
+                <li><a href="#">Maquillaje</a></li>
+                <li><a href="#">Ingredientes</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>La Ciencia Detrás de tu Belleza</h1>
+        <p>Reseñas honestas, análisis de ingredientes (INCI) y rutinas explicadas por expertos. Tu piel merece la verdad.</p>
+        <a href="#" class="btn">Leer Artículos Destacados</a>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">🔬</div>
+            <h3>Análisis Científico</h3>
+            <p>Traducimos los ingredientes complicados para que sepas qué compras.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3>Reseñas Honestas</h3>
+            <p>Probamos productos reales. Sin patrocinios ocultos.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🌿</div>
+            <h3>Cruelty Free</h3>
+            <p>Especial énfasis en cosmética ética y sostenible.</p>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h2>🎁 Regalo Exclusivo</h2>
+        <p>Suscríbete y recibe gratis nuestra <strong>"Guía Definitiva de Ácidos Exfoliantes"</strong>.</p>
+        <br>
+        <form>
+            <input type="email" placeholder="Tu correo electrónico">
+            <button type="submit" class="btn-sub">Lo quiero</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 BellaPiel. Todos los derechos reservados. | Aviso Legal | Privacidad</p>
+    </footer>
+
+</body>
+</html>
